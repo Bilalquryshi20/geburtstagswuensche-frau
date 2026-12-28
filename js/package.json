@@ -1,0 +1,17 @@
+{
+  "name": "geburtstagswuensche-frau",
+  "version": "0.1.0",
+  "description": "Kurze, freundliche Geburtstagswünsche für Frauen auf Deutsch, nach Anlass sortiert (Freundin, Mama, Kollegin, runder Geburtstag).",
+  "main": "index.js",
+  "license": "MIT",
+  "author": "Bilal Quryshi",
+  "homepage": "https://geburtstagswuenschefrau.de/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Bilalquryshi20/geburtstagswuensche-frau.git"
+  },
+  "keywords": [
+    "geburtstagswuensche",
+    "frau"
+  ]
+}

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geburtstagswuensche-frau"
+version = "0.1.0"
+description = 'Kurze, freundliche Geburtstagswünsche für Frauen auf Deutsch, nach Anlass sortiert (Freundin, Mama, Kollegin, runder Geburtstag).'
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+authors = [{name = "Bilal Quryshi"}]
+
+[project.urls]
+Homepage = "https://geburtstagswuenschefrau.de/"
+Source = "https://github.com/Bilalquryshi20/geburtstagswuensche-frau"
